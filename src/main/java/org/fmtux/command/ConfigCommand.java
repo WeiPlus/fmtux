@@ -4,6 +4,12 @@ import picocli.CommandLine;
 import picocli.CommandLine.Command;
 import picocli.CommandLine.Parameters;
 
+import java.io.IOException;
+import java.nio.file.Files;
+import java.nio.file.Path;
+
+import org.fmtux.util.AppFilePath;
+
 @Command(
         name = "config",
         description = "Manage global config",
@@ -24,9 +30,34 @@ public class ConfigCommand implements Runnable {
     static class ConfigInit implements Runnable {
         @Override
         public void run() {
-            System.out.println("config init todo");
+            Path configFile = AppFilePath.getGlobalConfigFile();
+            Path parentDir = configFile.getParent();
+
+            try {
+                // Create Folder
+                Files.createDirectories(parentDir);
+
+                if (Files.exists(configFile)) {
+                    System.err.println("Config file already exists: " + configFile);
+                    return;
+                }
+
+                // Default Template
+                String template = """
+                # Fmtux global configuration
+                [convert]
+                default-input-format = "json"
+                default-output-format = "yaml"
+                """;
+
+                Files.writeString(configFile, template);
+                System.out.println("Created config: " + configFile);
+            } catch (IOException e) {
+                System.err.println("Failed to create config: " + e.getMessage());
+            }
         }
     }
+
 
     @Command(name = "get", description = "Get config value")
     static class ConfigGet implements Runnable {
