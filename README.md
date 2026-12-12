@@ -30,4 +30,9 @@ A Java CLI tool for converting between CSV, JSON, YAML and TOML.
 ## Notes:
  > This app is safe, Offline use, no cloud sync
  > If You Use The Jar File,Please Have Java-21 On Your Computer
+ 
+## Credits:
+ 1. WeiPlus(All Code | Docs | Assets)
+ 2. Maven(Build Tool)
+ 3. Java 21(Programming language)
 

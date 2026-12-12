@@ -31,3 +31,8 @@ Documentation: [English](./docs/en/) | [简体中文](./docs/zh-CN/)
 > 这款app是安全的，无云同步，离线
 > 如果你使用的是Jar文件，请确保电脑上安装了Java-21
 
+## 鸣谢:
+1. WeiPlus(所有代码 | 文档 | 资产)
+2. Maven(构建工具)
+3. Java 21(编程语言)
+
