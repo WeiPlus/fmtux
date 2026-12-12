@@ -21,12 +21,13 @@ A Java CLI tool for converting between CSV, JSON, YAML and TOML.
  - ***TOML Configuration File***
 
 ## Installation Method:
- 1. Download APP File(JAR|EXE|DMG|APP-IMAGE)
+ 1. Download APP File(JAR|EXE(installer))
  2. Put the App File into a No-Chinese and No-Space Folder
- 3. Add environment variable(It is recommended to use FMTUX_HOME(System Variable) variable names and write FMTUX_HOME environment variables into the Path variable)
+ 3. Add environment variable(It is recommended to use FMTUX_HOME(System Variable) variable names and write FMTUX_HOME environment variables into the Path variable)(Program Directory)
  4. Execute Fmtux commands
  > For more, check out the app documentation
 
 ## Notes:
  > This app is safe, Offline use, no cloud sync
+ > If You Use The Jar File,Please Have Java-21 On Your Computer
 

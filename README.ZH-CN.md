@@ -21,12 +21,13 @@ Documentation: [English](./docs/en/) | [简体中文](./docs/zh-CN/)
 - ***TOML配置文件***
 
 ## 安装方法:
-1. 下载APP文件(JAR|EXE|DMG|APP-IMAGE)
+1. 下载APP文件(JAR|EXE(安装包))
 2. 将APP文件放入一个无空格并且无中文的文件夹
-3. 添加环境变量(推荐使用FMTUX_HOME(System Variable)作为变量名 并且将 FMTUX_HOME 写入Path环境变量)
+3. 添加环境变量(推荐使用FMTUX_HOME(System Variable)作为变量名 并且将 FMTUX_HOME 写入Path环境变量)(程序所在目录)
 4. 执行命令
 > 更多请查看文档
 
 ## 注意:
 > 这款app是安全的，无云同步，离线
+> 如果你使用的是Jar文件，请确保电脑上安装了Java-21
 
